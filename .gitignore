@@ -1,0 +1,66 @@
+# -----------------------------------------------------------
+# Python virtual environments
+# -----------------------------------------------------------
+arm-coreml-env/
+venv/
+.env/
+.env.*/
+*.pyc
+__pycache__/
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Pip cache
+pip-wheel-metadata/
+pip-wheelhouse/
+
+# -----------------------------------------------------------
+# CoreML model artifacts
+# -----------------------------------------------------------
+*.mlmodel
+*.mlpackage
+*.mlmodelc/
+*/model.mlmodel
+*/weight.bin
+*/Manifest.json
+
+# Large model checkpoints
+*.pth
+*.pt
+*.bin
+*.safetensors
+
+# Torch cache
+~/.cache/torch/
+.cache/torch/
+
+# -----------------------------------------------------------
+# macOS files
+# -----------------------------------------------------------
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Icon?
+Icon?
+._*
+
+# Thumbnails
+Thumbs.db
+ehthumbs.db
+
+# -----------------------------------------------------------
+# VSCode / JetBrains workspace & settings
+# -----------------------------------------------------------
+.vscode/
+.idea/
+*.iml
+
+# -----------------------------------------------------------
+# Logs
+# -----------------------------------------------------------
+*.log
+logs/
